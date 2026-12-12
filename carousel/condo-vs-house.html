@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crestview Living — Condo vs. House and Lot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#07251f; --deep:#041a16; --card:#0d3229;
+  --mint:#eaf9e1; --soft:#a9c9bb; --gold:#e7c27d; --gold-d:#b8924a;
+  --paper:#f5f0e6; --ink:#10261f; --muted:#5b6b64; --line:rgba(16,38,31,.14); --dline:rgba(234,249,225,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:Manrope,system-ui,sans-serif}
+.slide{width:1080px;height:1080px;position:relative;overflow:hidden;flex:none}
+em{font-style:italic;color:var(--gold)}
+.light em{color:var(--gold-d)}
+.dark{background:var(--green);color:var(--mint)}
+.light{background:var(--paper);color:var(--ink)}
+
+.top{position:absolute;left:72px;right:72px;top:56px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:700 18px/1 Manrope;letter-spacing:.28em;text-transform:uppercase}
+.top .brand{display:flex;align-items:center;gap:14px}
+.top .brand img{width:48px;height:48px;border-radius:50%}
+.top .count{font-weight:600;letter-spacing:.18em}
+.foot{position:absolute;left:72px;right:72px;bottom:50px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:600 18px/1 Manrope;letter-spacing:.2em;text-transform:uppercase}
+.prog{display:flex;gap:10px}
+.prog i{display:block;width:30px;height:4px;border-radius:2px;background:currentColor;opacity:.25}
+.prog i.on{opacity:1;width:60px}
+.swipe{display:flex;align-items:center;gap:14px}
+.swipe svg{width:44px;height:14px}
+.dark .top,.dark .foot{color:var(--soft)}
+.light .top,.light .foot{color:var(--muted)}
+
+.num{font:500 20px/1 Manrope;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.num b{font:italic 600 52px/1 "Playfair Display",serif;letter-spacing:0;color:var(--gold)}
+.light .num b{color:var(--gold-d)}
+.num span{display:block;width:54px;height:1.5px;background:currentColor;opacity:.5}
+h2{font:600 72px/1.02 "Playfair Display",serif;letter-spacing:-.01em}
+.photo{position:absolute;background-size:cover;background-repeat:no-repeat}
+
+/* pros / cons blocks */
+.grp{margin-top:26px}
+.grp h4{font:800 16px/1 Manrope;letter-spacing:.26em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:12px}
+.grp h4::after{content:"";flex:1;height:1.5px;background:currentColor;opacity:.2}
+.dark .grp h4{color:var(--gold)} .light .grp h4{color:var(--gold-d)}
+.grp ul{list-style:none}
+.grp li{display:grid;grid-template-columns:34px 1fr;padding:11px 0;align-items:baseline}
+.grp li i{font:normal 700 26px/1 Manrope}
+.grp.up li i{color:var(--gold)} .light .grp.up li i{color:var(--gold-d)}
+.grp.mind li i{opacity:.55}
+.grp strong{display:block;font:700 26px/1.2 Manrope}
+.grp small{display:block;font:500 20px/1.35 Manrope;opacity:.7;margin-top:3px}
+
+/* ---------- 1 HOOK ---------- */
+.s1 .half{position:absolute;top:0;bottom:0;width:50%;background-size:cover;filter:saturate(.85)}
+.s1 .l{left:0;background-image:url(photos/cvh-condo2.jpg);background-position:40% 30%}
+.s1 .r{right:0;background-image:url(photos/cvh-house2.jpg);background-position:46% 50%}
+.s1 .seam{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--gold);opacity:.9;z-index:2}
+.s1 .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,26,22,.7) 0%,rgba(4,26,22,0) 20%,rgba(4,26,22,0) 34%,rgba(4,26,22,.75) 54%,#041a16 74%)}
+.s1 .tag{position:absolute;top:150px;z-index:3;padding:12px 22px;border-radius:999px;background:rgba(4,26,22,.72);color:var(--mint);
+  font:700 17px/1 Manrope;letter-spacing:.26em;text-transform:uppercase}
+.s1 .tag.tl{left:72px} .s1 .tag.tr{right:72px}
+.s1 .or{position:absolute;left:50%;top:390px;width:112px;height:112px;margin-left:-56px;border-radius:50%;z-index:3;
+  background:var(--gold);color:var(--deep);display:grid;place-items:center;font:italic 600 46px/1 "Playfair Display",serif;
+  box-shadow:0 0 0 10px rgba(4,26,22,.55)}
+.s1 .content{position:absolute;left:72px;right:72px;bottom:118px;z-index:4;text-align:center}
+.s1 h1{font:600 104px/.96 "Playfair Display",serif;letter-spacing:-.015em;color:#fff}
+.s1 h1 em{white-space:nowrap}
+.s1 .sub{margin-top:24px;font:500 32px/1.3 Manrope;color:var(--mint)}
+.s1 .sub b{color:var(--gold);font-weight:700}
+.s1 .top{color:var(--mint)} .s1 .foot{color:var(--soft)}
+
+/* ---------- 2 CONDO ---------- */
+.s2 .photo{left:0;top:0;bottom:0;width:390px;background-image:url(photos/cvh-condo.jpg);background-position:30% 50%;filter:saturate(.8)}
+.s2 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,37,31,0) 70%,rgba(7,37,31,.6))}
+.s2 .top,.s2 .foot{left:450px}
+.s2 .ph-tag{position:absolute;left:28px;bottom:50px;z-index:3;padding:10px 18px;border-radius:999px;background:rgba(4,26,22,.78);color:var(--mint);font:700 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
+.s2 .content{position:absolute;left:450px;right:66px;top:148px}
+.s2 h2{margin-top:18px}
+
+/* ---------- 3 HOUSE & LOT ---------- */
+.s3 .photo{right:0;top:0;bottom:0;width:390px;background-image:url(photos/cvh-house.jpg);background-position:38% 50%;filter:saturate(.82)}
+.s3 .top,.s3 .foot{right:450px}
+.s3 .ph-tag{position:absolute;right:28px;bottom:50px;z-index:3;padding:10px 18px;border-radius:999px;background:rgba(4,26,22,.78);color:var(--mint);font:700 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
+.s3 .content{position:absolute;left:72px;right:450px;top:148px}
+.s3 h2{margin-top:18px}
+.s3 .grp li{padding:9px 0}
+
+/* ---------- 4 COMPARE ---------- */
+.s4 .content{position:absolute;left:72px;right:72px;top:146px}
+.s4 h2{margin-top:16px;font-size:64px}
+.tbl{margin-top:30px;border-radius:22px;overflow:hidden;border:1.5px solid var(--dline)}
+.tbl .row{display:grid;grid-template-columns:190px 1fr 1fr}
+.tbl .row>div{padding:15px 22px;font:500 21px/1.3 Manrope;color:var(--mint)}
+.tbl .row+.row>div{border-top:1.5px solid var(--dline)}
+.tbl .row>div+div{border-left:1.5px solid var(--dline)}
+.tbl .row>div:first-child{font:700 15px/1.3 Manrope;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center}
+.tbl .hd>div{background:var(--card);padding:18px 22px!important}
+.tbl .hd b{display:block;font:600 27px/1.1 "Playfair Display",serif;color:var(--gold)}
+.tbl .hd small{display:block;font:600 15px/1 Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.s4 .verdict{margin-top:20px;font:italic 500 25px/1.3 "Playfair Display",serif;color:var(--soft);text-align:center}
+.s4 .verdict b{font-style:italic;color:var(--mint);font-weight:600}
+
+/* ---------- 5 CLOSING ---------- */
+.s5 .photo{inset:0;background:var(--green) url(photos/cvh-life.jpg) 30% 0/auto 760px no-repeat;background-position:-180px 330px;filter:saturate(.8)}
+.s5 .shade{position:absolute;inset:0;background:linear-gradient(180deg,#041a16 0%,#07251f 33%,rgba(7,37,31,.75) 44%,rgba(7,37,31,.1) 58%,rgba(7,37,31,.05) 66%,rgba(4,26,22,.6) 82%,rgba(4,26,22,.95) 100%)}
+.s5 .content{position:absolute;left:72px;right:72px;top:146px;z-index:4}
+.s5 h2{font-size:68px;color:#fff;margin-top:18px}
+.s5 .lead{margin-top:16px;font:500 25px/1.42 Manrope;color:var(--mint);opacity:.85;max-width:880px}
+.cta{position:absolute;left:72px;right:72px;bottom:110px;z-index:4;background:var(--mint);color:var(--ink);border-radius:28px;padding:28px 34px 26px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cta p{font:600 32px/1.2 "Playfair Display",serif}
+.cta .agent{display:grid;grid-template-columns:112px 1fr auto;gap:24px;align-items:center;margin-top:18px;padding-top:18px;border-top:1.5px solid var(--line)}
+.cta .agent img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 2px var(--gold-d)}
+.cta .who{font:600 20px/1.45 Manrope;color:var(--muted)}
+.cta .who b{display:block;color:var(--ink);font:700 27px/1.2 "Playfair Display",serif;margin-bottom:4px}
+.cta .btn{background:var(--green);color:var(--mint);border-radius:999px;padding:20px 28px;font:700 21px/1 Manrope;letter-spacing:.06em;white-space:nowrap;display:flex;align-items:center;gap:14px}
+.cta .btn svg{width:26px;height:12px}
+.s5 .top,.s5 .foot{color:var(--soft)}
+
+/* ---- balance pass ---- */
+.s1 .seam{bottom:auto;height:640px;background:linear-gradient(180deg,var(--gold) 0%,var(--gold) 70%,rgba(231,194,125,0) 100%)}
+.s1 .or{top:360px}
+.s2 h2,.s3 h2{font-size:80px}
+.grp{margin-top:34px}
+.grp li{padding:13px 0}
+.s3 .grp li{padding:12px 0}
+.grp strong{font-size:28px}
+.grp small{font-size:21px}
+.s3 .photo{background-position:22% 50%}
+.tbl .row>div{padding:20px 22px;font-size:23px}
+.tbl .row>div:first-child{font-size:16px}
+.s4 .verdict{margin-top:26px;font-size:27px}
+.s5 .photo{background:var(--green) url(photos/cvh-life.jpg) -170px 300px/1260px auto no-repeat}
+</style>
+</head>
+<body>
+
+<!-- 1 HOOK -->
+<section class="slide s1 dark">
+  <div class="half l"></div><div class="half r"></div><div class="shade"></div><div class="seam"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">Buyer's Guide</div></div>
+  <div class="tag tl">Condominium</div><div class="tag tr">House &amp; Lot</div>
+  <div class="or">or</div>
+  <div class="content">
+    <h1>Condo or <em>House &amp; Lot?</em></h1>
+    <p class="sub">Which one is <b>actually</b> right for you?</p>
+  </div>
+  <div class="foot"><div class="prog"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="swipe">Swipe <svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 2 CONDO -->
+<section class="slide s2 dark">
+  <div class="photo"></div><div class="ph-tag">Vertical living</div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview</div><div class="count">01 / 03</div></div>
+  <div class="content">
+    <div class="num"><b>01</b><span></span>Condo living</div>
+    <h2>The <em>Condo</em></h2>
+    <div class="grp up"><h4>The upside</h4><ul>
+      <li><i>+</i><div><strong>City convenience</strong><small>Near work and establishments, depending on the project.</small></div></li>
+      <li><i>+</i><div><strong>Shared amenities</strong><small>Pools, gyms or lounges, depending on the development.</small></div></li>
+      <li><i>+</i><div><strong>Easier upkeep</strong><small>Compact units mean less to maintain.</small></div></li>
+    </ul></div>
+    <div class="grp mind"><h4>Keep in mind</h4><ul>
+      <li><i>–</i><div><strong>Monthly dues &amp; building rules</strong></div></li>
+      <li><i>–</i><div><strong>Limited private outdoor space</strong></div></li>
+      <li><i>–</i><div><strong>Less freedom for major renovations</strong></div></li>
+    </ul></div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 3 HOUSE & LOT -->
+<section class="slide s3 light">
+  <div class="photo"></div><div class="ph-tag">Room to grow</div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview</div><div class="count">02 / 03</div></div>
+  <div class="content">
+    <div class="num"><b>02</b><span></span>Ground-level living</div>
+    <h2>The<br><em style="white-space:nowrap">House &amp; Lot</em></h2>
+    <div class="grp up"><h4>The upside</h4><ul>
+      <li><i>+</i><div><strong>More private space</strong><small>Plus a possible yard, depending on the property.</small></div></li>
+      <li><i>+</i><div><strong>Freedom to personalize</strong><small>Subject to applicable rules.</small></div></li>
+      <li><i>+</i><div><strong>Fits growing families</strong><small>More rooms as your household grows.</small></div></li>
+    </ul></div>
+    <div class="grp mind"><h4>Keep in mind</h4><ul>
+      <li><i>–</i><div><strong>More maintenance is on you</strong></div></li>
+      <li><i>–</i><div><strong>Location &amp; access still matter</strong></div></li>
+      <li><i>–</i><div><strong>Factor in total ownership costs</strong></div></li>
+    </ul></div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i class="on"></i><i></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 4 COMPARE -->
+<section class="slide s4 dark">
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">03 / 03</div></div>
+  <div class="content">
+    <div class="num"><b>03</b><span></span>Side by side</div>
+    <h2>What Should You <em>Consider?</em></h2>
+    <div class="tbl">
+      <div class="row hd"><div></div><div><small>It may suit you if…</small><b>Condo</b></div><div><small>It may suit you if…</small><b>House &amp; Lot</b></div></div>
+      <div class="row"><div>Budget</div><div>Dues fit your monthly plan</div><div>You can set aside for upkeep</div></div>
+      <div class="row"><div>Lifestyle</div><div>You want the city close by</div><div>You prefer a quieter pace</div></div>
+      <div class="row"><div>Space</div><div>You need fewer rooms</div><div>You need room to grow</div></div>
+      <div class="row"><div>Location</div><div>A short commute comes first</div><div>A residential area comes first</div></div>
+      <div class="row"><div>Upkeep</div><div>You'd rather share it</div><div>You're fine doing it yourself</div></div>
+      <div class="row"><div>Long term</div><div>You want flexibility</div><div>You're putting down roots</div></div>
+    </div>
+    <p class="verdict">Neither is better. <b>The right one depends on you.</b></p>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i class="on"></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 5 CLOSING -->
+<section class="slide s5 dark">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">Your move</div></div>
+  <div class="content">
+    <h2>The Best Home Is the One That Fits Your <em>Lifestyle.</em></h2>
+    <p class="lead">Whether you prefer the convenience of condo living or the space of a house and lot, the right choice starts with understanding your needs.</p>
+  </div>
+  <div class="cta">
+    <p>Still deciding? Let&rsquo;s explore your property options together.</p>
+    <div class="agent">
+      <img src="photos/agent.jpg" alt="John-Lie Angeles">
+      <div class="who"><b>John-Lie Angeles</b>Property Investment Specialist<br>0956 397 4702 · @crestviewliving</div>
+      <div class="btn">Message us <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h24M19 1l5 5-5 5"/></svg></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i></i><i class="on"></i></div>
+    <div>PRC OR No. 18751593</div></div>
+</section>
+
+</body>
+</html>
