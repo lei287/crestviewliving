@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crestview Living (Square) — 5 Things to Consider Before Buying Your First Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#07251f; --deep:#041a16; --card:#0d3229;
+  --mint:#eaf9e1; --soft:#a9c9bb; --gold:#e7c27d; --gold-d:#b8924a;
+  --paper:#f5f0e6; --ink:#10261f; --muted:#5b6b64; --line:rgba(16,38,31,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:Manrope,system-ui,sans-serif}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;flex:none}
+.serif{font-family:"Playfair Display",Georgia,serif}
+em{font-style:italic;color:var(--gold)}
+
+/* shared chrome */
+.top{position:absolute;left:84px;right:84px;top:72px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:700 19px/1 Manrope;letter-spacing:.28em;text-transform:uppercase}
+.top .brand{display:flex;align-items:center;gap:16px}
+.top .brand img{width:52px;height:52px;border-radius:50%}
+.top .count{font-weight:600;letter-spacing:.18em}
+.foot{position:absolute;left:84px;right:84px;bottom:66px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:600 19px/1 Manrope;letter-spacing:.2em;text-transform:uppercase}
+.prog{display:flex;gap:10px}
+.prog i{display:block;width:34px;height:4px;border-radius:2px;background:currentColor;opacity:.25}
+.prog i.on{opacity:1;width:64px}
+.swipe{display:flex;align-items:center;gap:14px}
+.swipe svg{width:44px;height:14px}
+
+.dark{background:var(--green);color:var(--mint)}
+.dark .top,.dark .foot{color:var(--soft)}
+.light{background:var(--paper);color:var(--ink)}
+.light .top,.light .foot{color:var(--muted)}
+.light em{color:var(--gold-d)}
+
+.num{font:500 22px/1 Manrope;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:18px}
+.num b{font:italic 600 64px/1 "Playfair Display",serif;letter-spacing:0;color:var(--gold)}
+.light .num b{color:var(--gold-d)}
+.num span{display:block;width:60px;height:1.5px;background:currentColor;opacity:.5}
+h2{font:600 86px/1.02 "Playfair Display",serif;letter-spacing:-.01em}
+.lead{font:500 31px/1.42 Manrope}
+.dark .lead{color:var(--soft)}
+.light .lead{color:var(--muted)}
+
+/* list */
+.list{list-style:none;display:grid}
+.list li{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:24px 0;border-top:1.5px solid var(--line)}
+.dark .list li{border-color:rgba(234,249,225,.14)}
+.list li:last-child{border-bottom:1.5px solid var(--line)}
+.dark .list li:last-child{border-color:rgba(234,249,225,.14)}
+.list .k{font:italic 600 30px/1 "Playfair Display",serif;color:var(--gold-d)}
+.dark .list .k{color:var(--gold)}
+.list strong{display:block;font:700 33px/1.2 Manrope}
+.list small{display:block;font:500 25px/1.4 Manrope;margin-top:6px;opacity:.72}
+
+.photo{position:absolute;background-size:cover;background-repeat:no-repeat}
+
+/* ---------- 1 HOOK ---------- */
+.s1 .photo{inset:0;background-image:url(photos/hook.jpg);background-position:46% 50%;filter:saturate(.82) contrast(1.02)}
+.s1 .shade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(4,26,22,.72) 0%,rgba(4,26,22,.15) 22%,rgba(4,26,22,0) 36%,rgba(4,26,22,.55) 52%,rgba(4,26,22,.94) 70%,#041a16 100%)}
+.s1 .top{color:var(--mint)}
+.s1 .content{position:absolute;left:84px;right:84px;bottom:168px;z-index:4}
+.kicker{display:inline-flex;align-items:center;gap:14px;padding:14px 26px;border:1.5px solid rgba(231,194,125,.7);border-radius:999px;
+  font:700 21px/1 Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);background:rgba(4,26,22,.6)}
+.s1 h1{font:600 112px/.98 "Playfair Display",serif;letter-spacing:-.015em;margin-top:38px;color:#fff}
+.s1 h1 .big{font-size:150px;display:inline-block;color:var(--gold);font-style:italic;margin-right:6px;line-height:.8;vertical-align:-6px}
+.s1 .sub{display:flex;align-items:center;gap:22px;margin-top:40px;font:700 26px/1 Manrope;letter-spacing:.24em;text-transform:uppercase;color:var(--mint)}
+.s1 .sub span{width:70px;height:2px;background:var(--gold)}
+.s1 .foot{color:var(--soft)}
+
+/* ---------- 2 BUDGET ---------- */
+.s2 .photo{left:0;right:0;top:0;height:520px;background-image:url(photos/budget.jpg);background-position:50% 62%;filter:saturate(.7)}
+.s2 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,37,31,.75) 0%,rgba(7,37,31,0) 34%,rgba(7,37,31,0) 60%,var(--green) 100%)}
+.s2 .top{color:var(--mint)}
+.s2 .content{position:absolute;left:84px;right:84px;top:470px}
+.s2 h2{margin-top:26px}
+.s2 .lead{margin-top:22px;max-width:860px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.grid4 div{background:var(--card);border-radius:22px;padding:28px 30px 30px;border:1px solid rgba(234,249,225,.07)}
+.grid4 strong{display:block;font:700 30px/1.2 Manrope;color:var(--mint)}
+.grid4 strong::before{content:"";display:block;width:34px;height:3px;background:var(--gold);margin-bottom:18px;border-radius:2px}
+.grid4 small{display:block;font:500 24px/1.4 Manrope;color:var(--soft);margin-top:8px}
+
+/* ---------- 3 LOCATION ---------- */
+.s3 .photo{right:0;top:0;bottom:0;width:430px;background-image:url(photos/location.jpg);background-position:58% 50%;filter:saturate(.8)}
+.s3 .top{right:514px}
+.s3 .tag{position:absolute;right:40px;bottom:66px;z-index:5;writing-mode:vertical-rl;transform:rotate(180deg);
+  font:700 18px/1 Manrope;letter-spacing:.32em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.s3 .content{position:absolute;left:84px;width:520px;top:220px}
+.s3 h2{margin-top:28px;font-size:84px}
+.s3 .quote{margin-top:30px;font:italic 500 33px/1.35 "Playfair Display",serif;color:var(--ink);padding-left:24px;border-left:3px solid var(--gold-d)}
+.s3 .list{margin-top:44px}
+.s3 .list li{grid-template-columns:50px 1fr;padding:21px 0}
+.s3 .list strong{font-size:29px}
+.s3 .list small{font-size:23px}
+.s3 .foot{right:514px}
+
+/* ---------- 4 PROPERTY ---------- */
+.s4 .content{position:absolute;left:84px;right:84px;top:200px}
+.s4 h2{margin-top:26px}
+.s4 .lead{margin-top:22px}
+.s4 .row{display:grid;grid-template-columns:420px 1fr;gap:44px;margin-top:46px;align-items:stretch}
+.s4 .pic{border-radius:26px;background:url(photos/property.jpg) 40% 50%/cover;filter:saturate(.82);min-height:560px;position:relative}
+.s4 .pic span{position:absolute;left:20px;bottom:20px;padding:10px 18px;border-radius:999px;background:rgba(4,26,22,.78);
+  font:700 17px/1 Manrope;letter-spacing:.2em;text-transform:uppercase;color:var(--mint)}
+.s4 .vs{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid rgba(234,249,225,.16);border-radius:20px;overflow:hidden;margin-bottom:10px}
+.s4 .vs div{padding:22px 22px 24px}
+.s4 .vs div+div{border-left:1.5px solid rgba(234,249,225,.16)}
+.s4 .vs b{display:block;font:600 27px/1.1 "Playfair Display",serif;color:var(--gold)}
+.s4 .vs small{display:block;font:500 21px/1.4 Manrope;color:var(--soft);margin-top:8px}
+.s4 .list li{grid-template-columns:44px 1fr;padding:18px 0}
+.s4 .list strong{font-size:27px}
+.s4 .list small{font-size:22px}
+
+/* ---------- 5 PAYMENT ---------- */
+.s5 .photo{left:84px;right:84px;top:170px;height:360px;border-radius:26px;background-image:url(photos/contract.jpg);background-position:50% 42%;filter:saturate(.8)}
+.s5 .content{position:absolute;left:84px;right:84px;top:582px}
+.s5 h2{margin-top:24px;font-size:72px}
+.s5 .list{margin-top:34px;grid-template-columns:1fr 1fr;column-gap:44px}
+.s5 .list li{padding:20px 0}
+.s5 .list li:nth-last-child(2){border-bottom:1.5px solid var(--line)}
+.s5 .list strong{font-size:27px}
+.s5 .list small{font-size:22px}
+.s5 .note{margin-top:30px;display:flex;align-items:center;gap:18px;font:600 25px/1.4 Manrope;color:var(--ink)}
+.s5 .note i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font:italic 700 26px/1 "Playfair Display",serif}
+
+/* ---------- 6 CLOSING ---------- */
+.s6 .photo{inset:0;background:var(--green) url(photos/closeB.jpg) -420px 380px/1500px auto no-repeat;filter:saturate(.85)}
+.s6 .shade{position:absolute;inset:0;background:linear-gradient(180deg,#041a16 0%,#07251f 30%,rgba(7,37,31,.7) 42%,rgba(7,37,31,.08) 56%,rgba(7,37,31,0) 64%,rgba(4,26,22,.6) 80%,rgba(4,26,22,.95) 100%)}
+.s6 .top,.s6 .foot{color:var(--soft)}
+.s6 .content{position:absolute;left:84px;right:84px;top:210px;z-index:4}
+.s6 h2{font-size:100px;line-height:1;color:#fff}
+.s6 .lead{margin-top:28px;max-width:760px;color:var(--mint);opacity:.85}
+.cta{position:absolute;left:84px;right:84px;bottom:140px;z-index:4;background:var(--mint);color:var(--ink);border-radius:28px;padding:38px 40px 34px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cta p{font:600 40px/1.2 "Playfair Display",serif;max-width:760px}
+.cta .agent{display:grid;grid-template-columns:132px 1fr auto;gap:26px;align-items:center;margin-top:28px;padding-top:28px;border-top:1.5px solid var(--line)}
+.cta .agent img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 2px var(--gold-d)}
+.cta .who{font:600 22px/1.45 Manrope;color:var(--muted)}
+.cta .who b{display:block;color:var(--ink);font:700 30px/1.2 "Playfair Display",serif;margin-bottom:4px}
+.cta .btn{background:var(--green);color:var(--mint);border-radius:999px;padding:24px 34px;font:700 23px/1 Manrope;letter-spacing:.06em;white-space:nowrap;display:flex;align-items:center;gap:14px}
+.cta .btn svg{width:26px;height:12px}
+
+/* ===== SQUARE 1080x1080 OVERRIDES ===== */
+.slide{height:1080px}
+.top{top:58px}.foot{bottom:52px}
+h2{font-size:72px}
+.lead{font-size:27px;line-height:1.4}
+.num b{font-size:54px}
+.s1 .content{bottom:122px}
+.s1 h1{font-size:94px;margin-top:30px}
+.s1 h1 .big{font-size:126px}
+.s1 .sub{margin-top:30px}
+.s2 .photo{height:400px}
+.s2 .content{top:350px}
+.s2 h2{margin-top:18px}.s2 .lead{margin-top:14px}
+.grid4{margin-top:28px;gap:14px}
+.grid4 div{padding:20px 24px 22px}
+.grid4 strong{font-size:27px}.grid4 strong::before{margin-bottom:12px}
+.grid4 small{font-size:21px;margin-top:4px}
+.s3 .photo{width:400px}.s3 .top,.s3 .foot{right:480px}
+.s3 .content{top:160px;width:520px}
+.s3 h2{font-size:72px;margin-top:20px}
+.s3 .quote{font-size:28px;margin-top:20px}
+.s3 .list{margin-top:26px}
+.s3 .list li{padding:14px 0}
+.s3 .list strong{font-size:26px}.s3 .list small{font-size:21px;margin-top:3px}
+.s3 .tag{bottom:52px}
+.s4 .content{top:150px}
+.s4 h2{margin-top:18px}.s4 .lead{margin-top:14px}
+.s4 .row{margin-top:36px;grid-template-columns:380px 1fr;gap:36px}
+.s4 .pic{min-height:470px}
+.s4 .vs div{padding:16px 18px 18px}
+.s4 .vs b{font-size:25px}.s4 .vs small{font-size:19px;margin-top:5px}
+.s4 .list li{padding:16px 0}
+.s4 .list strong{font-size:25px}.s4 .list small{font-size:20px;margin-top:3px}
+.s5 .photo{top:140px;height:290px}
+.s5 .content{top:462px}
+.s5 h2{font-size:60px;margin-top:16px}
+.s5 .list{margin-top:22px}
+.s5 .list li{padding:14px 0}
+.s5 .list strong{font-size:25px}.s5 .list small{font-size:20px;margin-top:3px}
+.s5 .note{margin-top:20px;font-size:23px}
+.s6 .photo{background-position:-420px 250px;background-size:1400px auto}
+.s6 .content{top:150px}
+.s6 h2{font-size:76px;margin-top:22px!important}
+.s6 .lead{margin-top:18px}
+.cta{bottom:112px;padding:30px 36px 28px}
+.cta p{font-size:33px}
+.cta .agent{margin-top:20px;padding-top:20px;grid-template-columns:112px 1fr auto}
+.cta .agent img{width:112px;height:112px}
+.cta .who b{font-size:27px}.cta .who{font-size:20px}
+.cta .btn{padding:20px 28px;font-size:21px}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 — HOOK -->
+<section class="slide s1 dark" id="s1">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">First-Home Guide</div></div>
+  <div class="content">
+    <div class="kicker">Planning to buy your first home?</div>
+    <h1 class="serif"><span class="big">5</span> Things to Consider Before Buying Your <em style="white-space:nowrap">First Home</em></h1>
+    <div class="sub"><span></span>Read this before you buy</div>
+  </div>
+  <div class="foot"><div class="prog"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="swipe">Swipe <svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- SLIDE 2 — BUDGET -->
+<section class="slide s2 dark" id="s2">
+  <div class="photo"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">01 / 05</div></div>
+  <div class="content">
+    <div class="num"><b>01</b><span></span>Start with the numbers</div>
+    <h2>Know Your <em>Budget</em></h2>
+    <p class="lead">Aim for what you can comfortably afford, not just what you can qualify for.</p>
+    <div class="grid4">
+      <div><strong>Income &amp; expenses</strong><small>What's left each month after bills and savings?</small></div>
+      <div><strong>Down payment</strong><small>How much you can set aside upfront.</small></div>
+      <div><strong>Monthly amortization</strong><small>A payment you can keep up for years.</small></div>
+      <div><strong>Other fees</strong><small>Taxes, transfer fees and move-in costs add up.</small></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="swipe">Next <svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- SLIDE 3 — LOCATION -->
+<section class="slide s3 light" id="s3">
+  <div class="photo"></div>
+  <div class="tag">Where you live shapes how you live</div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview</div><div class="count">02 / 05</div></div>
+  <div class="content">
+    <div class="num"><b>02</b><span></span>Think daily life</div>
+    <h2>Location <em>Matters</em></h2>
+    <p class="quote">You can renovate a home. You can't change its address.</p>
+    <ul class="list">
+      <li><span class="k">a.</span><div><strong>Work, schools &amp; essentials</strong><small>How far is your everyday routine?</small></div></li>
+      <li><span class="k">b.</span><div><strong>Transport &amp; road access</strong><small>Check the commute at rush hour.</small></div></li>
+      <li><span class="k">c.</span><div><strong>The neighborhood</strong><small>Safety, noise and surroundings.</small></div></li>
+      <li><span class="k">d.</span><div><strong>Long-term convenience</strong><small>Will it still work in 5–10 years?</small></div></li>
+    </ul>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- SLIDE 4 — PROPERTY -->
+<section class="slide s4 dark" id="s4">
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">03 / 05</div></div>
+  <div class="content">
+    <div class="num"><b>03</b><span></span>Fit it to your life</div>
+    <h2>Choose the Right <em>Property</em></h2>
+    <p class="lead">Buy for the life you have now, and the one you're planning.</p>
+    <div class="row">
+      <div class="pic"><span>Space you'll actually use</span></div>
+      <div>
+        <div class="vs">
+          <div><b>House &amp; Lot</b><small>More space, room to grow, a yard of your own.</small></div>
+          <div><b>Condominium</b><small>City access, amenities, less upkeep.</small></div>
+        </div>
+        <ul class="list">
+          <li><span class="k">a.</span><div><strong>Size &amp; layout</strong><small>Does the floor plan suit your routine?</small></div></li>
+          <li><span class="k">b.</span><div><strong>Lifestyle &amp; family</strong><small>Who's living with you, today?</small></div></li>
+          <li><span class="k">c.</span><div><strong>Future plans</strong><small>Kids, work from home, aging parents.</small></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- SLIDE 5 — PAYMENT TERMS -->
+<section class="slide s5 light" id="s5">
+  <div class="photo"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">04 / 05</div></div>
+  <div class="content">
+    <div class="num"><b>04</b><span></span>Before you sign</div>
+    <h2>Check the Payment Terms &amp; <em>Property Details</em></h2>
+    <ul class="list">
+      <li><span class="k">a.</span><div><strong>The payment scheme</strong><small>Know what's due, and when.</small></div></li>
+      <li><span class="k">b.</span><div><strong>Contract &amp; details</strong><small>Read every page. Match it to the unit.</small></div></li>
+      <li><span class="k">c.</span><div><strong>Applicable fees</strong><small>Ask what's included, and what isn't.</small></div></li>
+      <li><span class="k">d.</span><div><strong>Verify the source</strong><small>Confirm with authorized representatives.</small></div></li>
+    </ul>
+    <p class="note"><i>?</i>If something isn't clear, ask. No question is too small.</p>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div>
+    <div class="swipe"><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- SLIDE 6 — CLOSING & CTA -->
+<section class="slide s6 dark" id="s6">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">05 / 05</div></div>
+  <div class="content">
+    <div class="num" style="color:var(--soft)"><b>05</b><span></span>Take your time</div>
+    <h2 style="margin-top:30px">Your First Home Should Be the <em>Right</em> Home.</h2>
+    <p class="lead">Take your time, do your research, and make an informed decision.</p>
+  </div>
+  <div class="cta">
+    <p>Thinking of buying your first home?<br>Let&rsquo;s explore your options.</p>
+    <div class="agent">
+      <img src="photos/agent.jpg" alt="John-Lie Angeles">
+      <div class="who"><b>John-Lie Angeles</b>Property Investment Specialist<br>0956 397 4702 · @crestviewliving</div>
+      <div class="btn">Message us <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h24M19 1l5 5-5 5"/></svg></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div>
+    <div>PRC OR No. 18751593</div></div>
+</section>
+
+</body>
+</html>
