@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crestview Living — A Beginner's Guide to Buying a Residential Lot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#07251f; --deep:#041a16; --card:#0d3229;
+  --mint:#eaf9e1; --soft:#a9c9bb; --gold:#e7c27d; --gold-d:#b8924a;
+  --paper:#f5f0e6; --ink:#10261f; --muted:#5b6b64; --line:rgba(16,38,31,.14); --dline:rgba(234,249,225,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#cfcfcf;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:Manrope,system-ui,sans-serif}
+.slide{width:1080px;height:1080px;position:relative;overflow:hidden;flex:none}
+em{font-style:italic;color:var(--gold)}
+.light em{color:var(--gold-d)}
+.dark{background:var(--green);color:var(--mint)}
+.light{background:var(--paper);color:var(--ink)}
+
+.top{position:absolute;left:72px;right:72px;top:56px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:700 18px/1 Manrope;letter-spacing:.28em;text-transform:uppercase}
+.top .brand{display:flex;align-items:center;gap:14px}
+.top .brand img{width:72px;height:72px;border-radius:50%;margin:-12px 0}
+.top .count{font-weight:600;letter-spacing:.18em}
+.foot{position:absolute;left:72px;right:72px;bottom:50px;display:flex;justify-content:space-between;align-items:center;z-index:5;
+  font:600 18px/1 Manrope;letter-spacing:.2em;text-transform:uppercase}
+.prog{display:flex;gap:10px}
+.prog i{display:block;width:30px;height:4px;border-radius:2px;background:currentColor;opacity:.25}
+.prog i.on{opacity:1;width:60px}
+.swipe{display:flex;align-items:center;gap:14px}
+.swipe svg{width:44px;height:14px}
+.dark .top,.dark .foot{color:var(--soft)}
+.light .top,.light .foot{color:var(--muted)}
+
+.num{font:500 20px/1 Manrope;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.num b{font:italic 600 52px/1 "Playfair Display",serif;letter-spacing:0;color:var(--gold)}
+.light .num b{color:var(--gold-d)}
+.num span{display:block;width:54px;height:1.5px;background:currentColor;opacity:.5}
+h2{font:600 72px/1.02 "Playfair Display",serif;letter-spacing:-.01em}
+.photo{position:absolute;background-size:cover;background-repeat:no-repeat}
+
+/* pros / cons blocks */
+.grp{margin-top:26px}
+.grp h4{font:800 16px/1 Manrope;letter-spacing:.26em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:12px}
+.grp h4::after{content:"";flex:1;height:1.5px;background:currentColor;opacity:.2}
+.dark .grp h4{color:var(--gold)} .light .grp h4{color:var(--gold-d)}
+.grp ul{list-style:none}
+.grp li{display:grid;grid-template-columns:34px 1fr;padding:11px 0;align-items:baseline}
+.grp li i{font:normal 700 26px/1 Manrope}
+.grp.up li i{color:var(--gold)} .light .grp.up li i{color:var(--gold-d)}
+.grp.mind li i{opacity:.55}
+.grp strong{display:block;font:700 26px/1.2 Manrope}
+.grp small{display:block;font:500 20px/1.35 Manrope;opacity:.7;margin-top:3px}
+
+.cta{position:absolute;left:72px;right:72px;bottom:110px;z-index:4;background:var(--mint);color:var(--ink);border-radius:28px;padding:28px 34px 26px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cta p{font:600 32px/1.2 "Playfair Display",serif}
+.cta .agent{display:grid;grid-template-columns:112px 1fr auto;gap:24px;align-items:center;margin-top:18px;padding-top:18px;border-top:1.5px solid var(--line)}
+.cta .agent img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 2px var(--gold-d)}
+.cta .who{font:600 20px/1.45 Manrope;color:var(--muted)}
+.cta .who b{display:block;color:var(--ink);font:700 27px/1.2 "Playfair Display",serif;margin-bottom:4px}
+.cta .btn{background:var(--green);color:var(--mint);border-radius:999px;padding:20px 28px;font:700 21px/1 Manrope;letter-spacing:.06em;white-space:nowrap;display:flex;align-items:center;gap:14px}
+.cta .btn svg{width:26px;height:12px}
+/* 1 HOOK */
+.s1 .photo{inset:0;background-image:url(photos/lot-hook.jpg);background-size:auto 100%;background-position:8% 50%;filter:saturate(.85)}
+.s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,26,22,.7) 0%,rgba(4,26,22,.05) 20%,rgba(4,26,22,0) 32%,rgba(4,26,22,.7) 50%,rgba(4,26,22,.96) 68%,#041a16 100%)}
+.s1 .top{color:var(--mint)} .s1 .foot{color:var(--soft)}
+.s1 .content{position:absolute;left:72px;right:72px;bottom:118px;z-index:4}
+.kicker{display:inline-flex;padding:13px 24px;border:1.5px solid rgba(231,194,125,.7);border-radius:999px;background:rgba(4,26,22,.55);
+  font:700 19px/1 Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.s1 h1{font:600 110px/.96 "Playfair Display",serif;letter-spacing:-.015em;margin-top:26px;color:#fff}
+.s1 .sub{display:flex;align-items:flex-start;gap:20px;margin-top:28px;font:600 28px/1.35 Manrope;color:var(--mint)}
+.s1 .sub i{flex:none;width:64px;height:2px;background:var(--gold);margin-top:18px}
+.s1 .sub b{color:var(--gold)}
+
+/* 2 LOCATION & PURPOSE */
+.s2 .photo{left:0;right:0;top:0;height:330px;background-image:url(photos/lot-street.jpg);background-position:50% 62%;filter:saturate(.75)}
+.s2 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,37,31,.75) 0%,rgba(7,37,31,0) 36%,rgba(7,37,31,0) 55%,var(--green) 100%)}
+.s2 .top{color:var(--mint)}
+.s2 .content{position:absolute;left:72px;right:72px;top:288px}
+.s2 h2{margin-top:16px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;margin-top:8px}
+.s2 .grp li{padding:12px 0}
+
+/* 3 VERIFY */
+.s3 .photo{right:0;top:0;bottom:0;width:360px;background-image:url(photos/lot-plans.jpg);background-size:auto 130%;background-position:40% 92%;filter:saturate(.8)}
+.s3 .top,.s3 .foot{right:420px}
+.s3 .ph-tag{position:absolute;right:26px;bottom:50px;z-index:3;padding:10px 18px;border-radius:999px;background:rgba(4,26,22,.78);color:var(--mint);font:700 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
+.s3 .content{position:absolute;left:72px;right:420px;top:146px}
+.s3 h2{margin-top:16px;font-size:70px}
+.vlist{list-style:none;margin-top:22px}
+.vlist li{display:grid;grid-template-columns:44px 1fr;padding:13px 0;border-top:1.5px solid var(--line);align-items:baseline}
+.vlist li:last-child{border-bottom:1.5px solid var(--line)}
+.vlist i{font:normal 800 17px/1 Manrope;color:var(--paper);background:var(--green);border-radius:50%;width:28px;height:28px;display:grid;place-items:center;transform:translateY(3px)}
+.vlist strong{display:block;font:700 25px/1.2 Manrope}
+.vlist small{display:block;font:500 19px/1.35 Manrope;color:var(--muted);margin-top:3px}
+.s3 .note{margin-top:16px;font:italic 500 19px/1.4 "Playfair Display",serif;color:var(--muted)}
+
+/* 4 BUDGET */
+.s4 .content{position:absolute;left:72px;right:72px;top:146px}
+.s4 .head{display:grid;grid-template-columns:1fr 290px;gap:34px;align-items:end}
+.s4 .pic{height:220px;border-radius:22px;background:url(photos/lot-budget.jpg) 55% 60%/cover;filter:saturate(.8)}
+.s4 h2{margin-top:16px}
+.s4 .lead{margin-top:12px;font:500 24px/1.4 Manrope;color:var(--soft)}
+.receipt{margin-top:28px;background:var(--mint);color:var(--ink);border-radius:22px;padding:14px 34px 10px;position:relative}
+.receipt .ln{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1.5px dashed rgba(16,38,31,.2)}
+.receipt .ln strong{font:700 24px/1.2 Manrope;white-space:nowrap}
+.receipt .ln small{font:500 19px/1.3 Manrope;color:var(--muted)}
+.receipt .ln em{margin-left:auto;font:italic 600 15px/1 Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);white-space:nowrap;font-style:normal}
+.receipt .tot{display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px}
+.receipt .tot b{font:600 28px/1 "Playfair Display",serif}
+.receipt .tot span{font:800 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+
+/* 5 CLOSING */
+.s5 .photo{inset:0;background:var(--green) url(photos/lot-home.jpg) -250px 260px/1300px auto no-repeat;filter:saturate(.85)}
+.s5 .shade{position:absolute;inset:0;background:linear-gradient(180deg,#041a16 0%,#07251f 31%,rgba(7,37,31,.75) 42%,rgba(7,37,31,.08) 56%,rgba(7,37,31,0) 64%,rgba(4,26,22,.6) 82%,rgba(4,26,22,.95) 100%)}
+.s5 .content{position:absolute;left:72px;right:72px;top:146px;z-index:4}
+.s5 h2{font-size:70px;color:#fff;margin-top:18px}
+.s5 .lead{margin-top:16px;font:500 25px/1.42 Manrope;color:var(--mint);opacity:.85;max-width:900px}
+.s5 .top,.s5 .foot{color:var(--soft)}
+
+/* balance pass */
+.s2 .photo{height:380px}
+.s2 .content{top:338px}
+.s2 h2{font-size:76px}
+.cols{margin-top:14px}
+.s2 .grp li{padding:16px 0}
+.s2 .grp strong{font-size:29px}
+.s2 .grp small{font-size:22px}
+.s3 h2{font-size:76px}
+.vlist{margin-top:26px}
+.vlist li{padding:17px 0;grid-template-columns:48px 1fr}
+.vlist i{width:32px;height:32px;font-size:19px}
+.vlist strong{font-size:27px}
+.vlist small{font-size:21px}
+.s3 .note{font-size:21px;margin-top:20px}
+.s4 .pic{height:260px}
+.s4 .head{grid-template-columns:1fr 320px}
+.receipt{margin-top:32px;padding:18px 36px 14px}
+.receipt .ln{padding:19px 0}
+.receipt .ln strong{font-size:28px}
+.receipt .ln em{font-size:16px}
+.receipt .tot{padding:22px 0 12px}
+.receipt .tot b{font-size:34px}
+.receipt .tot span{font-size:16px}
+.cta p{font-size:31px}
+</style>
+</head>
+<body>
+
+<!-- 1 HOOK -->
+<section class="slide s1 dark">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">Beginner's Guide</div></div>
+  <div class="content">
+    <div class="kicker">Before you sign for that lot</div>
+    <h1>Planning to<br>Buy a <em>Lot?</em></h1>
+    <p class="sub"><i></i><span>Here&rsquo;s what every first-time buyer should know <b>before making a decision.</b></span></p>
+  </div>
+  <div class="foot"><div class="prog"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="swipe">Swipe <svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 2 LOCATION & PURPOSE -->
+<section class="slide s2 dark">
+  <div class="photo"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">01 / 03</div></div>
+  <div class="content">
+    <div class="num"><b>01</b><span></span>Start with the why and where</div>
+    <h2>Location &amp; <em>Purpose</em></h2>
+    <div class="cols">
+      <div class="grp up"><h4>The location</h4><ul>
+        <li><i>+</i><div><strong>Close to essentials</strong><small>Work, schools, hospitals and daily needs.</small></div></li>
+        <li><i>+</i><div><strong>Road access &amp; transport</strong><small>How easy is it to get in and out?</small></div></li>
+        <li><i>+</i><div><strong>The neighborhood</strong><small>Safety, surroundings and the feel of the area.</small></div></li>
+      </ul></div>
+      <div class="grp up"><h4>Your purpose</h4><ul>
+        <li><i>+</i><div><strong>What it&rsquo;s for</strong><small>A future home, family use or another plan.</small></div></li>
+        <li><i>+</i><div><strong>Your long-term plans</strong><small>Where do you see yourself in 5&ndash;10 years?</small></div></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i class="on"></i><i></i><i></i><i></i></div><div class=swipe><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 3 VERIFY -->
+<section class="slide s3 light">
+  <div class="photo"></div><div class="ph-tag">Check twice, buy once</div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview</div><div class="count">02 / 03</div></div>
+  <div class="content">
+    <div class="num"><b>02</b><span></span>Do your due diligence</div>
+    <h2>Verify the <em>Lot</em></h2>
+    <ul class="vlist">
+      <li><i>✓</i><div><strong>Title &amp; ownership</strong><small>Verify with the proper professionals or authorities.</small></div></li>
+      <li><i>✓</i><div><strong>Boundaries &amp; measurements</strong><small>Confirm with a qualified surveyor when needed.</small></div></li>
+      <li><i>✓</i><div><strong>Zoning &amp; land use</strong><small>Know what you can build, and any restrictions.</small></div></li>
+      <li><i>✓</i><div><strong>Roads, utilities &amp; site status</strong><small>Ask about access, water, power and development.</small></div></li>
+      <li><i>✓</i><div><strong>Documents &amp; requirements</strong><small>Understand each one before you proceed.</small></div></li>
+    </ul>
+    <p class="note">These are due-diligence checks, not legal advice. When in doubt, consult a professional.</p>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i class="on"></i><i></i><i></i></div><div class=swipe><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 4 BUDGET -->
+<section class="slide s4 dark">
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">03 / 03</div></div>
+  <div class="content">
+    <div class="head">
+      <div><div class="num"><b>03</b><span></span>Look past the price tag</div>
+        <h2>Know Your <em>True Cost</em></h2></div>
+      <div class="pic"></div>
+    </div>
+    <div class="receipt">
+      <div class="ln"><strong>Lot price &amp; payment terms</strong></div>
+      <div class="ln"><strong>Reservation &amp; down payment</strong><em>If applicable</em></div>
+      <div class="ln"><strong>Monthly installments or financing</strong><em>If applicable</em></div>
+      <div class="ln"><strong>Taxes, transfer costs &amp; other charges</strong></div>
+      <div class="ln"><strong>Construction, utilities &amp; site prep</strong></div>
+      <div class="tot"><b>= Your real budget</b><span>Not just the advertised price</span></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i class="on"></i><i></i></div><div class=swipe><svg viewBox="0 0 44 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h42M36 1l6 6-6 6"/></svg></div></div>
+</section>
+
+<!-- 5 CLOSING -->
+<section class="slide s5 dark">
+  <div class="photo"></div><div class="shade"></div>
+  <div class="top"><div class="brand"><img src="photos/logo.png" alt="">Crestview Living</div><div class="count">Your next step</div></div>
+  <div class="content">
+    <h2>A Smart Lot Purchase Starts With the <em>Right Questions.</em></h2>
+    <p class="lead">Take your time, verify the details, and choose a property that fits your budget and future plans.</p>
+  </div>
+  <div class="cta">
+    <p>Looking for a residential lot for your future home?<br>Let&rsquo;s explore your options together.</p>
+    <div class="agent">
+      <img src="photos/agent.jpg" alt="John-Lie Angeles">
+      <div class="who"><b>John-Lie Angeles</b>Property Investment Specialist<br>0956 397 4702 · @crestviewliving</div>
+      <div class="btn">Send a message <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h24M19 1l5 5-5 5"/></svg></div>
+    </div>
+  </div>
+  <div class="foot"><div class="prog"><i></i><i></i><i></i><i></i><i class="on"></i></div><div>PRC OR No. 18751593</div></div>
+</section>
+
+</body>
+</html>
