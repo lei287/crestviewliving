@@ -1,0 +1,10 @@
+// Renders each slide of carousel.html to 1080x1350 PNG + JPG.
+const {chromium}=require('playwright');const path=require('path');const fs=require('fs');
+(async()=>{
+  const out=path.join(__dirname,'export');fs.mkdirSync(out,{recursive:true});
+  const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1500},deviceScaleFactor:Number(process.argv[2]||1)});
+  await p.goto('file://'+path.join(__dirname,'carousel.html'));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(800);
+  for(let i=1;i<=6;i++){const el=await p.$('#s'+i);
+    await el.screenshot({path:`${out}/slide-${i}.png`});await el.screenshot({path:`${out}/slide-${i}.jpg`,type:'jpeg',quality:92});}
+  await b.close();
+})();
