@@ -222,7 +222,9 @@ $('form').addEventListener('submit',e=>{e.preventDefault();const o=$('ok'),out=$
  const btn=$('send'),fd=new FormData($('form'));btn.disabled=true;btn.textContent='Sending…';
  const data=Object.fromEntries(fd);delete data['bot-field'];delete data['form-name'];
  const toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fd).toString()}).then(r=>{if(!r.ok)throw 0});
- const toGmail=fetch('https://formsubmit.co/ajax/angelesjohnlie@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({...data,_subject:'New Crestview Living inquiry from '+n,_template:'table'})}).then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw 0});
+ const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),25000);
+ const toGmail=fetch('https://formsubmit.co/ajax/angelesjohnlie@gmail.com',{signal:ac.signal,method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({...data,_subject:'New Crestview Living inquiry from '+n,_template:'table'})}).then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw 0}).finally(()=>clearTimeout(tm));
+ o.className='';o.style.display='block';o.textContent='Sending your inquiry… this can take up to 15 seconds. Please keep this page open.';
  Promise.any([toNetlify,toGmail])
  .then(()=>{$('form').reset();out.style.display='none';o.className='good';o.style.display='block';o.textContent='Thank you, '+n+'! Your inquiry was sent. I\'ll get back to you soon.'})
  .catch(()=>{o.className='';o.style.display='block';o.textContent='Sorry, the form could not send right now. You can email or copy the message below instead.';out.style.display='block'})
