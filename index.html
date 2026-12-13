@@ -147,17 +147,17 @@ footer .legal{opacity:.8;font-size:13px}
     <input type="hidden" name="form-name" value="inquiry">
     <p hidden><label>Leave this empty <input name="bot-field"></label></p>
     <h2>Find a place that feels like yours</h2>
-    <p class="sub">Send me your details and I'll get back to you soon, or call or text 0956 397 4702. Fields marked * are required.</p>
+    <p class="sub">Send me your details and I'll get back to you soon, or call or text 0956 397 4702. Only your name and mobile number are required.</p>
     <div class="two">
       <div class="f"><label for="c-name">Name *</label><input id="c-name" name="name" autocomplete="name" required></div>
       <div class="f"><label for="c-phone">Mobile number *</label><input id="c-phone" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="09XX XXX XXXX" required></div>
     </div>
-    <div class="f"><label for="c-email">Email *</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="f"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
     <div class="f"><label for="c-need">I'm interested in</label>
       <select id="c-need" name="interest"><option>My first home</option><option>A home for my family</option><option>A property as an OFW</option><option>A property investment</option><option>Something else</option></select></div>
     <div class="f"><label for="c-budget">Budget</label>
       <select id="c-budget" name="budget"><option>Under ₱5M</option><option>₱5M – ₱10M</option><option>₱10M – ₱20M</option><option>Above ₱20M</option><option>Not sure yet</option></select></div>
-    <div class="f"><label for="c-loc">Preferred location *</label><input id="c-loc" name="location" required></div>
+    <div class="f"><label for="c-loc">Preferred location</label><input id="c-loc" name="location"></div>
     <div class="f"><label for="c-msg">Message</label><textarea id="c-msg" name="message" placeholder="Unit type, timeline, questions…"></textarea></div>
     <button class="btn" type="submit" id="send">Send inquiry</button>
     <div id="ok" role="status"></div>
@@ -175,11 +175,11 @@ footer .legal{opacity:.8;font-size:13px}
 const $=id=>document.getElementById(id);
 $('form').addEventListener('submit',e=>{e.preventDefault();const o=$('ok'),out=$('out');
  const v=id=>$(id).value.trim(),n=v('c-name');
- const chk=[['c-name','your name',x=>x.length>1],['c-phone','a valid mobile number (e.g. 0956 397 4702)',x=>/^(\+?63|0)9\d{9}$/.test(x.replace(/[\s-]/g,''))],['c-email','a valid email',x=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x)],['c-loc','your preferred location',x=>x.length>1]];
+ const chk=[['c-name','your name',x=>x.length>1],['c-phone','a valid mobile number (e.g. 0956 397 4702)',x=>/^(\+?63|0)9\d{9}$/.test(x.replace(/[\s-]/g,''))],['c-email','a valid email (or leave it empty)',x=>!x||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x)]];
  const bad=chk.filter(([id,,ok])=>{const b=!ok(v(id));$(id).setAttribute('aria-invalid',b);return b});
  if(bad.length){o.style.display='block';out.style.display='none';o.textContent='Please add '+bad.map(x=>x[1]).join(', ')+'.';$(bad[0][0]).focus();return}
  o.style.display='none';
- const body=`Hi John-Lie,\n\nI'm interested in: ${v('c-need')}\nBudget: ${v('c-budget')}\nPreferred location: ${v('c-loc')}\n\n${v('c-msg')}\n\n${n}\n${v('c-phone')}\n${v('c-email')}`.replace(/\n{3,}/g,'\n\n');
+ const body=`Hi John-Lie,\n\nI'm interested in: ${v('c-need')}\nBudget: ${v('c-budget')}\nPreferred location: ${v('c-loc')||'Open'}\n\n${v('c-msg')}\n\n${n}\n${v('c-phone')}\n${v('c-email')}`.replace(/\n{3,}/g,'\n\n');
  $('msg').textContent=body;
  $('mail').href='mailto:angelesjohnlie@gmail.com?subject='+encodeURIComponent('Property inquiry from '+n)+'&body='+encodeURIComponent(body);
  const btn=$('send'),fd=new FormData($('form'));btn.disabled=true;btn.textContent='Sending…';
