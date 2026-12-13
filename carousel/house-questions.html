@@ -7,9 +7,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --green:#07251f; --deep:#041a16; --card:#0d3229;
-  --mint:#eaf9e1; --soft:#a9c9bb; --gold:#e7c27d; --gold-d:#b8924a;
-  --paper:#f5f0e6; --ink:#10261f; --muted:#5b6b64; --line:rgba(16,38,31,.14); --dline:rgba(234,249,225,.14);
+  --green:#75161e; --deep:#3a0a0f; --card:#85222b;
+  --mint:#faf6f0; --soft:#e8d3c8; --gold:#d6b47f; --gold-d:#a9834f;
+  --paper:#faf6f0; --ink:#561219; --muted:#7b655a; --line:rgba(86,18,25,.14); --dline:rgba(250,246,240,.14);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#cfcfcf;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:Manrope,system-ui,sans-serif}
@@ -65,20 +65,20 @@ h2{font:600 72px/1.02 "Playfair Display",serif;letter-spacing:-.01em}
 
 .cta .agent{grid-template-columns:104px 1fr auto}
 .cta .agent img{width:104px;height:104px}
-.kicker{display:inline-flex;padding:13px 24px;border:1.5px solid rgba(231,194,125,.7);border-radius:999px;background:rgba(4,26,22,.55);
+.kicker{display:inline-flex;padding:13px 24px;border:1.5px solid rgba(214,180,127,.7);border-radius:999px;background:rgba(58,10,15,.55);
   font:700 19px/1 Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .hook .photo{inset:0;background-size:cover}
-.hook .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,26,22,.7) 0%,rgba(4,26,22,.05) 20%,rgba(4,26,22,0) 32%,rgba(4,26,22,.7) 50%,rgba(4,26,22,.96) 68%,#041a16 100%)}
+.hook .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,10,15,.7) 0%,rgba(58,10,15,.05) 20%,rgba(58,10,15,0) 32%,rgba(58,10,15,.7) 50%,rgba(58,10,15,.96) 68%,#3a0a0f 100%)}
 .hook .top{color:var(--mint)} .hook .foot{color:var(--soft)}
 .hook .content{position:absolute;left:72px;right:72px;bottom:118px;z-index:4}
 .hook h1{font:600 92px/.98 "Playfair Display",serif;letter-spacing:-.015em;margin-top:26px;color:#fff}
 .hook .sub{display:flex;align-items:flex-start;gap:20px;margin-top:26px;font:600 28px/1.35 Manrope;color:var(--mint)}
 .hook .sub i{flex:none;width:64px;height:2px;background:var(--gold);margin-top:18px}
 .band{left:0;right:0;top:0;filter:saturate(.78)}
-.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,37,31,.75) 0%,rgba(7,37,31,0) 36%,rgba(7,37,31,0) 55%,var(--green) 100%)}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(117,22,30,.75) 0%,rgba(117,22,30,0) 36%,rgba(117,22,30,0) 55%,var(--green) 100%)}
 .colR{right:0;top:0;bottom:0;filter:saturate(.82)}
 .colL{left:0;top:0;bottom:0;filter:saturate(.82)}
-.ph-tag{position:absolute;bottom:50px;z-index:3;padding:10px 18px;border-radius:999px;background:rgba(4,26,22,.78);color:var(--mint);font:700 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
+.ph-tag{position:absolute;bottom:50px;z-index:3;padding:10px 18px;border-radius:999px;background:rgba(58,10,15,.78);color:var(--mint);font:700 15px/1 Manrope;letter-spacing:.22em;text-transform:uppercase}
 .note{font:italic 500 21px/1.4 "Playfair Display",serif;opacity:.75}
 
 .hook .photo{background-size:auto 100%}
@@ -96,7 +96,7 @@ h2{font:600 72px/1.02 "Playfair Display",serif;letter-spacing:-.01em}
 .cards{display:grid;gap:16px;margin-top:28px}
 .cards.c2{grid-template-columns:1fr 1fr}
 .cards.c3{grid-template-columns:repeat(3,1fr)}
-.cards>div{background:var(--card);border-radius:22px;padding:26px 26px 28px;border:1px solid rgba(234,249,225,.07)}
+.cards>div{background:var(--card);border-radius:22px;padding:26px 26px 28px;border:1px solid rgba(250,246,240,.07)}
 .light .cards>div{background:#fff;border:1px solid var(--line)}
 .cards strong{display:block;font:700 26px/1.25 Manrope}
 .cards small{display:block;font:500 20px/1.42 Manrope;opacity:.75;margin-top:8px}
