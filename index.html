@@ -99,6 +99,21 @@ footer .legal{opacity:.8;font-size:13px}
 .gallery figure{flex:0 0 min(78%,300px);margin:0;scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .gallery img{display:block;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover}
 .gallery figcaption{padding:10px 14px 14px;font-size:14px;color:var(--soft)}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend{font-weight:700;font-size:15px;margin-bottom:8px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-weight:600;font-size:15px;cursor:pointer;color:var(--maroon2)}
+.chip input:checked+span{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.finder{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,5vw,28px)}
+.summary{background:var(--bg);border-radius:14px;padding:12px 14px;margin:4px 0 16px;font-weight:600;color:var(--maroon2)}
+.fbtns{display:grid;gap:10px}
+.fbtns .btn{justify-content:center;padding:0 20px;min-height:52px;font-size:16px}
+.fbtns .primary{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.hint{font-size:13px;color:var(--soft);margin:10px 0 0}
+.devs a.ext{display:inline-block;margin-top:8px;color:var(--soft);font-weight:600;font-size:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.links a,.btn{transition:none}}
 </style>
 </head>
@@ -118,7 +133,7 @@ footer .legal{opacity:.8;font-size:13px}
   
 
   <div class="links">
-    <a class="feature" href="#contact"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 2 11h3v10h5v-6h4v6h5V11h3z"/></svg></span><span>Ask about available units</span><span>›</span></a>
+    <a class="feature" href="#find"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 2 11h3v10h5v-6h4v6h5V11h3z"/></svg></span><span>Find a home that fits you</span><span>›</span></a>
     <a href="https://m.me/61595476856789"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.2 7.1V22l3-1.7c1.2.3 2.5.5 3.8.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></span><span>Chat with me on Messenger</span><span>›</span></a>
     <a href="viber://chat?number=%2B639563974702"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 1.6c-3 0-6 .3-7.8 2C2.6 5.2 2.2 7.6 2.1 10.6c-.1 3 0 6.5 3.3 7.6v3.1c0 .6.7.9 1.1.5l2.9-3.1c.9.1 1.7.1 2.6.1 3 0 6-.3 7.8-2 1.6-1.6 2-4 2.1-7 .1-3-.3-5.5-2-7.1C18 1.9 15 1.6 12 1.6zm4.6 13.3-.9.9c-.6.6-1.6.4-2.6-.1a13.5 13.5 0 0 1-5.1-5c-.5-1-.7-2-.1-2.6l.9-.9c.3-.3.8-.3 1.1 0l1.1 1.4c.3.3.3.8 0 1.1l-.5.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.5c.3-.3.8-.3 1.1 0l1.4 1.1c.4.3.4.8.1 1.1zM13 5.5c2.9.2 5 2.3 5.2 5.2h-1.1A4.1 4.1 0 0 0 13 6.6zm0 2.1c1.7.1 3 1.4 3.1 3.1H15a2 2 0 0 0-2-2z"/></svg></span><span>Message me on Viber</span><span>›</span></a>
     <a href="tel:09563974702"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span><span>Call or text 0956 397 4702</span><span>›</span></a>
@@ -133,14 +148,33 @@ footer .legal{opacity:.8;font-size:13px}
   </nav>
 </header>
 
+<section class="col" id="find">
+  <h2>Find your home</h2>
+  <p class="sub">I can help you with any Avida or Amaia project. Tap what you're looking for and I'll send you the projects and units that match.</p>
+  <div class="finder">
+    <fieldset><legend>Brand</legend><div class="chips"><label class="chip"><input type="radio" name="f-brand" value="Avida" checked><span>Avida</span></label><label class="chip"><input type="radio" name="f-brand" value="Amaia"><span>Amaia</span></label><label class="chip"><input type="radio" name="f-brand" value="Either"><span>Either</span></label></div></fieldset>
+    <fieldset><legend>Property type</legend><div class="chips"><label class="chip"><input type="radio" name="f-type" value="Condo" checked><span>Condo</span></label><label class="chip"><input type="radio" name="f-type" value="House and lot"><span>House and lot</span></label><label class="chip"><input type="radio" name="f-type" value="Lot only"><span>Lot only</span></label><label class="chip"><input type="radio" name="f-type" value="Not sure"><span>Not sure</span></label></div></fieldset>
+    <fieldset><legend>Area</legend><div class="chips"><label class="chip"><input type="radio" name="f-area" value="Laguna" checked><span>Laguna</span></label><label class="chip"><input type="radio" name="f-area" value="Cavite"><span>Cavite</span></label><label class="chip"><input type="radio" name="f-area" value="Metro Manila"><span>Metro Manila</span></label><label class="chip"><input type="radio" name="f-area" value="Open to any"><span>Open to any</span></label></div></fieldset>
+    <fieldset><legend>Budget</legend><div class="chips"><label class="chip"><input type="radio" name="f-budget" value="Under ₱5M" checked><span>Under ₱5M</span></label><label class="chip"><input type="radio" name="f-budget" value="₱5M – ₱10M"><span>₱5M – ₱10M</span></label><label class="chip"><input type="radio" name="f-budget" value="₱10M – ₱20M"><span>₱10M – ₱20M</span></label><label class="chip"><input type="radio" name="f-budget" value="Above ₱20M"><span>Above ₱20M</span></label><label class="chip"><input type="radio" name="f-budget" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+    <fieldset><legend>Buying for</legend><div class="chips"><label class="chip"><input type="radio" name="f-for" value="My first home" checked><span>My first home</span></label><label class="chip"><input type="radio" name="f-for" value="A home for my family"><span>A home for my family</span></label><label class="chip"><input type="radio" name="f-for" value="A property as an OFW"><span>A property as an OFW</span></label><label class="chip"><input type="radio" name="f-for" value="A property investment"><span>A property investment</span></label></div></fieldset>
+    <p class="summary" id="fsum"></p>
+    <div class="fbtns">
+      <button type="button" class="btn primary" id="f-form">Send my picks</button>
+      <button type="button" class="btn" id="f-msgr">Send on Messenger</button>
+      <button type="button" class="btn" id="f-viber">Send on Viber</button>
+    </div>
+    <p class="hint" id="fhint">Messenger: your picks are copied, so just paste them in the chat.</p>
+  </div>
+</section>
+
 <section class="col" id="about">
   <h2>A better way to explore your next home</h2>
   <p class="sub">Whether you're purchasing your first home, planning for your family, exploring opportunities as an OFW, or researching property investments, Crestview Living helps you navigate your options with clear information and personalized guidance.</p>
   <p class="sub">I understand that purchasing a property involves important decisions about budget, location, lifestyle and long-term plans. My goal is to listen to your needs, help you compare available options, and guide you through the inquiry and purchasing steps.</p>
   <h3 style="font-size:22px;margin:28px 0 12px">Brands I represent</h3>
   <div class="devs">
-    <div><h3>Avida</h3><p>Ayala Land's brand for mid-market condominiums and communities.</p><a href="#contact">Ask for available Avida units ›</a></div>
-    <div><h3>Amaia</h3><p>Ayala Land's brand for affordable homes and condominiums.</p><a href="#contact">Ask for available Amaia units ›</a></div>
+    <div><h3>Avida</h3><p>Ayala Land's brand for mid-market condominiums and communities.</p><a href="#find">Ask for available Avida units ›</a><br><a class="ext" href="https://www.avidaland.com" target="_blank" rel="noopener">Browse Avida projects on the official site ↗</a></div>
+    <div><h3>Amaia</h3><p>Ayala Land's brand for affordable homes and condominiums.</p><a href="#find">Ask for available Amaia units ›</a><br><a class="ext" href="https://www.amaialand.com" target="_blank" rel="noopener">Browse Amaia projects on the official site ↗</a></div>
   </div>
 </section>
 
@@ -226,6 +260,21 @@ $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.write
 const gal=$('gallery'),gstep=d=>{const w=gal.querySelector('figure').offsetWidth+14;gal.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 $('gprev').addEventListener('click',()=>gstep(-1));$('gnext').addEventListener('click',()=>gstep(1));
 gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();gstep(1)}if(e.key==='ArrowLeft'){e.preventDefault();gstep(-1)}});
+const pick=k=>document.querySelector(`input[name="f-${k}"]:checked`).value;
+const picks=()=>{const b=pick('brand'),ty=pick('type');return {b,ty,a:pick('area'),bu:pick('budget'),fo:pick('for'),
+ text:`Hi John-Lie! I'm looking for: ${b==='Either'?'Avida or Amaia':b}, ${ty==='Not sure'?'any property type':ty.toLowerCase()}, in ${a2(pick('area'))}. Budget: ${pick('budget')}. Buying for: ${pick('for').toLowerCase()}.`}};
+const a2=a=>a==='Open to any'?'any area':a;
+const showSum=()=>{$('fsum').textContent=picks().text};
+document.querySelectorAll('.finder input').forEach(i=>i.addEventListener('change',showSum));showSum();
+const copyPicks=async()=>{try{await navigator.clipboard.writeText(picks().text);return true}catch{return false}};
+$('f-form').addEventListener('click',()=>{const p=picks();
+ const setSel=(id,val)=>{const s=$(id);for(const o of s.options)if(o.value===val||o.text===val){s.value=o.value;return}};
+ setSel('c-need',p.fo);setSel('c-budget',p.bu);
+ $('c-loc').value=p.a==='Open to any'?'':p.a;
+ $('c-msg').value=`Looking for: ${p.b==='Either'?'Avida or Amaia':p.b}, ${p.ty==='Not sure'?'any property type':p.ty}.`;
+ $('contact').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});setTimeout(()=>$('c-name').focus({preventScroll:true}),500)});
+$('f-msgr').addEventListener('click',async()=>{const ok=await copyPicks();$('fhint').textContent=ok?'Copied! Paste your picks in the Messenger chat.':'Opening Messenger… type or paste your picks there.';location.href='https://m.me/61595476856789'});
+$('f-viber').addEventListener('click',()=>{location.href='viber://chat?number=%2B639563974702&draft='+encodeURIComponent(picks().text)});
 $('yr').textContent=new Date().getFullYear();
 }
 </script>
