@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crestviewliving.netlify.app/sitemap.xml
