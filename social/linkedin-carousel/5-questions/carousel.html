@@ -42,6 +42,14 @@ ul.pts li::before{content:"";position:absolute;left:4px;top:18px;width:20px;heig
 .photo{border-radius:50%;overflow:hidden;flex:none}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .fine{font-size:20px;line-height:1.45;opacity:.85}
+.qc{display:grid;grid-template-columns:84px 1fr;gap:28px;background:var(--paper);border:2px solid var(--line);border-radius:26px;padding:40px 40px 40px 34px}
+.qc>b{width:84px;height:84px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font:700 42px "Playfair Display",serif;font-variant-numeric:lining-nums}
+.qc h3{font:700 48px/1.12 "Playfair Display",serif;color:var(--maroon2);margin-bottom:18px}
+.qc ul{list-style:none;padding:0;display:grid;gap:12px}
+.qc li{font-size:31px;line-height:1.4;padding-left:36px;position:relative;color:var(--ink)}
+.qc li::before{content:"";position:absolute;left:2px;top:15px;width:16px;height:16px;border-radius:50%;border:4px solid var(--gold)}
+.qc .w{margin-top:18px;font-size:27px;color:var(--maroon);font-style:italic}
+.qs{display:grid;gap:30px;margin-top:44px}
 </style>
 </head>
 <body>
@@ -56,99 +64,35 @@ ul.pts li::before{content:"";position:absolute;left:4px;top:18px;width:20px;heig
     <p class="lead">Most buyers start by asking "Which project?" The better first question is "What do <i>I</i> actually need?"</p>
   </div>
   <div class="swipe">Swipe to read →</div>
-  <div class="foot"><span>John-Lie Angeles · Accredited Property Specialist</span><span class="pg">1 / 9</span></div>
+  <div class="foot"><span>John-Lie Angeles · Accredited Property Specialist</span><span class="pg">1 / 5</span></div>
 </section>
 
-<!-- 2 · Why -->
+<!-- 2 · Money -->
 <section class="s">
-  <div class="kick">Why questions come first</div>
-  <h2>A property is a long-term decision, not a quick purchase.</h2>
-  <p class="lead" style="max-width:28ch">When buyers skip these questions, they often choose based on a nice model unit or a limited-time promo, then realise later it doesn't fit their budget, their commute or their plans.</p>
-  <div class="why"><small>The goal</small><p>Know your own answers first, so every option you see can be compared against them.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">2 / 9</span></div>
+  <div class="kick">Questions 1–2 · Your budget</div>
+  <h2>Start with the numbers.</h2>
+  <div class="qs"><div class="qc"><b>1</b><div><h3>How much can I <em>comfortably</em> pay every month?</h3><ul><li>Plan for the reservation fee, the down payment and the monthly amortization</li><li>Keep your emergency fund separate</li></ul><p class="w">The right home is one you can keep paying for.</p></div></div><div class="qc"><b>2</b><div><h3>How will I finance the balance?</h3><ul><li>Bank loan, Pag-IBIG housing loan or in-house financing</li><li>Check your eligibility before you reserve</li></ul><p class="w">Your financing option shapes your monthly payment.</p></div></div></div>
+  <div class="foot"><span>Crestview Living</span><span class="pg">2 / 5</span></div>
 </section>
 
-<!-- 3 · Q1 -->
+<!-- 3 · Life -->
 <section class="s">
-  <div class="qn"><b>1</b><span>Question one</span></div>
-  <h2>How much can I <em>comfortably</em> pay every month?</h2>
-  <ul class="pts">
-    <li>Look beyond the total contract price</li>
-    <li>Plan for the reservation fee, the down payment and the monthly amortization</li>
-    <li>Keep an emergency fund separate from your home budget</li>
-  </ul>
-  <div class="why"><small>Why it matters</small><p>The right home is one you can keep paying for, even in a tight month.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">3 / 9</span></div>
+  <div class="kick">Questions 3–4 · Your daily life</div>
+  <h2>Then, how you’ll live.</h2>
+  <div class="qs"><div class="qc"><b>3</b><div><h3>Where does my daily life actually happen?</h3><ul><li>Your commute, family, schools and hospitals</li><li>Visit at rush hour, when you’d really travel</li></ul><p class="w">A lower price can cost more with a long daily commute.</p></div></div><div class="qc"><b>4</b><div><h3>When do I need to move in?</h3><ul><li><b style="color:var(--maroon)">Pre-selling:</b> more time to pay, but you wait for turnover</li><li><b style="color:var(--maroon)">Ready for occupancy:</b> move in sooner, usually with more upfront</li></ul><p class="w">If you’re renting while you wait, timing affects your total cost.</p></div></div></div>
+  <div class="foot"><span>Crestview Living</span><span class="pg">3 / 5</span></div>
 </section>
 
-<!-- 4 · Q2 -->
+<!-- 4 · Goal -->
 <section class="s">
-  <div class="qn"><b>2</b><span>Question two</span></div>
-  <h2>How will I finance the balance?</h2>
-  <ul class="pts">
-    <li>Common routes: bank loan, Pag-IBIG housing loan or in-house financing</li>
-    <li>Each has different requirements, rates and approval times</li>
-    <li>Check your eligibility early, not after you reserve</li>
-  </ul>
-  <div class="why"><small>Why it matters</small><p>Your financing option shapes your monthly payment, so compare them before choosing a unit.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">4 / 9</span></div>
+  <div class="kick">Question 5 · Your goal</div>
+  <h2>Finally, be clear on <em>why</em> you’re buying.</h2>
+  <div class="qs"><div class="qc"><b>5</b><div><h3>Is this a home, an investment, or both?</h3><ul><li><b style="color:var(--maroon)">To live in:</b> focus on space, comfort and community</li><li><b style="color:var(--maroon)">To rent out:</b> focus on location, demand and unit size</li></ul><p class="w">Your goal decides whether a condo or a house and lot fits better.</p></div></div></div>
+  <div class="why" style="margin-top:40px"><small>The takeaway</small><p>Answer these 5 questions before you compare projects. Your answers become the checklist for every option you see.</p></div>
+  <div class="foot"><span>Crestview Living</span><span class="pg">4 / 5</span></div>
 </section>
 
-<!-- 5 · Q3 -->
-<section class="s">
-  <div class="qn"><b>3</b><span>Question three</span></div>
-  <h2>Where does my daily life actually happen?</h2>
-  <ul class="pts">
-    <li>Your commute to work, now and in a few years</li>
-    <li>Distance to family, schools, hospitals and groceries</li>
-    <li>Visit at the times you'd really travel, such as rush hour</li>
-  </ul>
-  <div class="why"><small>Why it matters</small><p>A lower price can cost more over time if every day starts with a long commute.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">5 / 9</span></div>
-</section>
-
-<!-- 6 · Q4 -->
-<section class="s">
-  <div class="qn"><b>4</b><span>Question four</span></div>
-  <h2>When do I need to move in?</h2>
-  <ul class="pts">
-    <li><b style="color:var(--maroon)">Pre-selling:</b> more time to pay the down payment, but you wait for turnover</li>
-    <li><b style="color:var(--maroon)">Ready for occupancy:</b> move in sooner, usually with a larger upfront payment</li>
-    <li>Match the turnover date to your real timeline</li>
-  </ul>
-  <div class="why"><small>Why it matters</small><p>If you're paying rent while you wait, the timing affects your total cost.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">6 / 9</span></div>
-</section>
-
-<!-- 7 · Q5 -->
-<section class="s">
-  <div class="qn"><b>5</b><span>Question five</span></div>
-  <h2>Is this a home, an investment, or both?</h2>
-  <ul class="pts">
-    <li><b style="color:var(--maroon)">To live in:</b> focus on space, comfort and community</li>
-    <li><b style="color:var(--maroon)">To rent out:</b> focus on location, demand and unit size</li>
-    <li>Your goal decides whether a condo or a house and lot fits better</li>
-  </ul>
-  <div class="why"><small>Why it matters</small><p>The same unit can be a great home and a weak investment, or the other way around.</p></div>
-  <div class="foot"><span>Crestview Living</span><span class="pg">7 / 9</span></div>
-</section>
-
-<!-- 8 · Recap -->
-<section class="s">
-  <div class="kick">Save this for later</div>
-  <h2>Before you choose a project, answer these:</h2>
-  <ol class="recap">
-    <li>How much can I comfortably pay every month?</li>
-    <li>How will I finance the balance?</li>
-    <li>Where does my daily life actually happen?</li>
-    <li>When do I need to move in?</li>
-    <li>Is this a home, an investment, or both?</li>
-  </ol>
-  <p style="font-size:30px;margin-top:auto">Once you have your answers, comparing projects becomes much simpler.</p>
-  <div class="foot"><span>Crestview Living</span><span class="pg">8 / 9</span></div>
-</section>
-
-<!-- 9 · Message -->
+<!-- 5 · Message -->
 <section class="s dark">
   <div class="kick" style="color:#e2c9a4">Exploring your options?</div>
   <h2>Feel free to connect with me if you're exploring your options.</h2>
@@ -162,7 +106,7 @@ ul.pts li::before{content:"";position:absolute;left:4px;top:18px;width:20px;heig
     </div>
   </div>
   <p class="fine" style="margin-top:auto">PRC OR No. 18751593 · Supervising broker: Jayson Leong, REB License No. 0034450. Independent accredited seller of Avida and Amaia properties. This content is general information, not financial advice.</p>
-  <div class="foot"><span>Crestview Living</span><span class="pg">9 / 9</span></div>
+  <div class="foot"><span>Crestview Living</span><span class="pg">5 / 5</span></div>
 </section>
 
 </body>
