@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Closer Look at Residential Living in Vermosa, Cavite</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:1080px 1350px;margin:0}
+:root{--bg:#f8f4ec;--paper:#fffdf9;--ink:#2b1a1c;--soft:#6b5853;--maroon:#8b1c24;--maroon2:#6f141b;--gold:#b08d57;--line:#e7ddcc}
+*{box-sizing:border-box;margin:0}
+body{font:600 34px/1.45 Manrope,sans-serif;color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);padding:96px 88px 150px;display:flex;flex-direction:column;break-after:page}
+.s.dark{background:var(--maroon2);color:#f3e6d3}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.08;color:var(--maroon2)}
+.dark h1,.dark h2{color:#fff}
+h1{font-size:100px}
+h2{font-size:76px}
+h1,h2,.qn b,.recap li::before{font-variant-numeric:lining-nums}
+.qn+h2{font-size:84px}
+em{font-style:italic;color:var(--gold)}
+.kick{font:800 24px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+p{color:var(--soft)}
+.dark p{color:#f3e6d3}
+.lead{font-size:38px;margin-top:34px;max-width:24ch}
+.logo{height:150px;width:auto;align-self:flex-start}
+.foot{position:absolute;left:88px;right:88px;bottom:56px;display:flex;justify-content:space-between;font:700 22px Manrope;color:var(--soft);border-top:2px solid var(--line);padding-top:24px}
+.dark .foot{color:#e2c9a4;border-color:rgba(255,255,255,.18)}
+.foot .pg{color:var(--gold)}
+.swipe{display:inline-flex;background:var(--maroon);color:#fff;font:800 28px Manrope;padding:20px 34px;border-radius:999px;margin-top:auto;align-self:flex-start}
+.qn{display:flex;align-items:center;gap:22px;margin-bottom:34px}
+.qn b{width:92px;height:92px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font:700 46px "Playfair Display",serif}
+.qn span{font:800 24px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.why{margin-top:auto;background:var(--paper);border:2px solid var(--line);border-left:8px solid var(--gold);border-radius:22px;padding:32px 36px}
+.why small{display:block;font:800 22px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--maroon);margin-bottom:12px}
+.why p{font-size:34px;color:var(--ink)}
+ul.pts{list-style:none;padding:0;margin-top:52px;display:grid;gap:34px}
+ul.pts li{font-size:38px;line-height:1.4;padding-left:50px;position:relative;color:var(--ink)}
+ul.pts li::before{content:"";position:absolute;left:4px;top:18px;width:20px;height:20px;border-radius:50%;border:4px solid var(--gold)}
+.recap{list-style:none;padding:0;margin-top:44px;display:grid;gap:16px;counter-reset:n}
+.recap li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:22px 28px;font-size:32px;color:var(--ink)}
+.recap li::before{content:counter(n);width:60px;height:60px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font:700 30px "Playfair Display",serif}
+.photo{border-radius:50%;overflow:hidden;flex:none}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.fine{font-size:20px;line-height:1.45;opacity:.85}
+.qc{display:grid;grid-template-columns:84px 1fr;gap:28px;background:var(--paper);border:2px solid var(--line);border-radius:26px;padding:40px 40px 40px 34px}
+.qc>b{width:84px;height:84px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font:700 42px "Playfair Display",serif;font-variant-numeric:lining-nums}
+.qc h3{font:700 48px/1.12 "Playfair Display",serif;color:var(--maroon2);margin-bottom:18px}
+.qc ul{list-style:none;padding:0;display:grid;gap:12px}
+.qc li{font-size:31px;line-height:1.4;padding-left:36px;position:relative;color:var(--ink)}
+.qc li::before{content:"";position:absolute;left:2px;top:15px;width:16px;height:16px;border-radius:50%;border:4px solid var(--gold)}
+.qc .w{margin-top:18px;font-size:27px;color:var(--maroon);font-style:italic}
+.qs{display:grid;gap:30px;margin-top:44px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.col2{background:var(--paper);border:2px solid var(--line);border-radius:26px;padding:40px 34px;border-top:10px solid var(--gold)}
+.col2.own{border-top-color:var(--maroon)}
+.col2 h3{font:700 50px "Playfair Display",serif;color:var(--maroon2);margin-bottom:18px}
+.col2 small{display:block;font:800 21px Manrope;letter-spacing:.16em;text-transform:uppercase;margin:30px 0 12px}
+.col2 .pro{color:#2f6b3a}.col2 .con{color:var(--maroon)}
+.col2 ul{list-style:none;padding:0;display:grid;gap:14px}
+.col2 li{font-size:31px;line-height:1.35;color:var(--ink);padding-left:30px;position:relative}
+.col2 li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border-radius:50%;border:4px solid var(--gold)}
+.ask{display:grid;gap:18px;margin-top:40px}
+.ask>div{display:grid;grid-template-columns:70px 1fr;gap:24px;align-items:start;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:24px 30px}
+.ask b{width:70px;height:70px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font:700 34px "Playfair Display",serif;font-variant-numeric:lining-nums}
+.ask h3{font:700 38px/1.15 "Playfair Display",serif;color:var(--maroon2)}
+.ask p{font-size:28px;margin-top:6px}
+.vs{display:flex;align-items:center;gap:26px;margin-top:56px}
+.vs span{flex:1;text-align:center;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:28px 10px;font:700 44px "Playfair Display",serif;color:var(--maroon2)}
+.vs i{font:italic 700 40px "Playfair Display",serif;color:var(--gold)}
+.path{display:grid;gap:0;margin-top:40px}
+.path>div{display:grid;grid-template-columns:40px 1fr;gap:24px;padding:0 0 30px;position:relative}
+.path>div::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--maroon);margin-top:10px;margin-left:6px}
+.path>div:not(:last-child)::after{content:"";position:absolute;left:19px;top:44px;bottom:0;width:3px;background:var(--gold);opacity:.6}
+.path h3{font:700 40px/1.15 "Playfair Display",serif;color:var(--maroon2)}
+.path p{font-size:29px;margin-top:6px}
+.fit{display:grid;gap:24px;margin-top:40px}
+.fit>div{background:var(--paper);border:2px solid var(--line);border-left:10px solid var(--gold);border-radius:24px;padding:32px 36px}
+.fit>div.h{border-left-color:var(--maroon)}
+.fit h3{font:700 44px "Playfair Display",serif;color:var(--maroon2);margin-bottom:14px}
+.fit ul{list-style:none;padding:0;display:grid;gap:10px}
+.fit li{font-size:31px;line-height:1.35;color:var(--ink);padding-left:44px;position:relative}
+.fit li::before{content:"✓";position:absolute;left:0;top:0;color:var(--gold);font-weight:800}
+.fit .h li::before{color:var(--maroon)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.feat>div{background:var(--paper);border:2px solid var(--line);border-top:8px solid var(--maroon);border-radius:24px;padding:30px 30px 34px}
+.feat>div:nth-child(even){border-top-color:var(--gold)}
+.feat small{display:block;font:800 21px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.feat h3{font:700 40px/1.12 "Playfair Display",serif;color:var(--maroon2);margin-bottom:12px}
+.feat p{font-size:28px;line-height:1.4}
+.proj{display:grid;gap:18px;margin-top:36px}
+.proj>div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:26px 32px}
+.proj h3{font:700 40px/1.15 "Playfair Display",serif;color:var(--maroon2)}
+.proj span{font:800 20px Manrope;letter-spacing:.12em;color:#fff;background:var(--maroon);border-radius:999px;padding:6px 16px;display:inline-block;margin-bottom:10px}
+.proj .pr{text-align:right;font:700 48px "Playfair Display",serif;color:var(--maroon);font-variant-numeric:lining-nums}
+.proj .pr small{display:block;font:600 21px Manrope;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<!-- 1 · Hook -->
+<section class="s">
+  <img class="logo" src="../logo-round.png" alt="Crestview Living">
+  <div style="margin-top:70px">
+    <div class="kick">Location spotlight · Cavite</div>
+    <h1>A closer look at Vermosa.</h1>
+    <h2 style="margin-top:22px;color:var(--maroon)"><em>What residential living there is really like.</em></h2>
+    <p class="lead" style="max-width:27ch">Vermosa is Ayala Land’s master-planned estate in Imus and Dasmariñas, Cavite, built around an active, connected way of living.</p>
+  </div>
+  <div class="swipe">Swipe for a closer look →</div>
+  <div class="foot"><span>John-Lie Angeles · Accredited Property Specialist</span><span class="pg">1 / 4</span></div>
+</section>
+
+<!-- 2 · Features -->
+<section class="s">
+  <div class="kick">What stands out</div>
+  <h2>Why buyers are looking south.</h2>
+  <div class="feat">
+    <div><small>Access</small><h3>Along the Daang Hari corridor</h3><p>Connected to Alabang and the south via Daang Hari and the Muntinlupa–Cavite Expressway.</p></div>
+    <div><small>Active living</small><h3>Ayala Vermosa Sports Hub</h3><p>Sports and wellness facilities as part of everyday life in the estate.</p></div>
+    <div><small>Convenience</small><h3>Ayala Malls Vermosa</h3><p>Shopping, dining and daily errands within the estate.</p></div>
+    <div><small>Open space</small><h3>Parks and green areas</h3><p>A large share of the estate is planned for parks and gardens.</p></div>
+  </div>
+  <div class="foot"><span>Crestview Living</span><span class="pg">2 / 4</span></div>
+</section>
+
+<!-- 3 · Living options -->
+<section class="s">
+  <div class="kick">Residential options</div>
+  <h2>Avida communities in Vermosa.</h2>
+  <div class="proj">
+    <div><div><span>AVIDA</span><h3>Sentria Storeys Vermosa</h3></div><div class="pr"><small>Starts at</small>₱5.6M</div></div>
+    <div><div><span>AVIDA</span><h3>Parklane Settings Vermosa</h3></div><div class="pr"><small>Starts at</small>₱7.7M</div></div>
+  </div>
+  <div class="fit" style="margin-top:30px">
+    <div class="h"><h3>Vermosa may suit you if…</h3><ul><li>You want space and an active lifestyle for your family</li><li>You work in Alabang or the south of Metro Manila</li><li>You’re upgrading to a master-planned community</li></ul></div>
+  </div>
+  <p class="fine" style="margin-top:22px">Starting prices as of December 2026 and subject to change.</p>
+  <div class="foot"><span>Crestview Living</span><span class="pg">3 / 4</span></div>
+</section>
+
+<!-- 4 · Message -->
+<section class="s dark">
+  <div class="kick" style="color:#e2c9a4">Exploring your options?</div>
+  <h2>Feel free to connect with me if you're exploring your options.</h2>
+  <p class="lead" style="max-width:30ch">If Vermosa is on your list, I’m happy to share the latest price list and available units, and to arrange a site visit so you can see the estate for yourself.</p>
+  <div style="display:flex;gap:36px;align-items:center;margin-top:60px">
+    <div class="photo" style="width:240px;height:240px;border:6px solid var(--gold)"><img src="../headshot.jpg" alt="John-Lie Angeles"></div>
+    <div style="font-size:28px;line-height:1.6">
+      <div style="font:700 44px 'Playfair Display',serif;color:#fff">John-Lie Angeles</div>
+      <div>Accredited Property Specialist</div>
+      <div>0956 397 4702 · crestviewliving.netlify.app</div>
+    </div>
+  </div>
+  <p class="fine" style="margin-top:auto">PRC OR No. 18751593 · Supervising broker: Jayson Leong, REB License No. 0034450. Independent accredited seller of Avida and Amaia properties. This content is general information, not financial advice.</p>
+  <div class="foot"><span>Crestview Living</span><span class="pg">4 / 4</span></div>
+</section>
+
+</body>
+</html>
