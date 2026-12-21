@@ -4,7 +4,7 @@ A few months ago, I graduated with a BS in Psychology from Batangas State Univer
 
 It's not the path many expected, so I wanted to share how it happened.
 
-I went straight into real estate after graduating, inspired by my brother-in-law, a real estate manager. What I admired most wasn't the sales. It was how he built genuine connections with people, and how the conversation didn't stop after the buyer paid the down payment. His clients went from strangers to family.
+I went straight into real estate after graduating, inspired by my sister and her husband, my brother-in-law, who is a real estate manager. What I admired most wasn't the sales. It was how they built genuine connections with people, and how the conversation didn't stop after the buyer paid the down payment. Their clients went from strangers to family.
 
 The switch wasn't easy. I had no background in sales or marketing. The Avida and Ayala Land training program (ACE Batch 22, October 14–19) helped me understand what real estate truly is, and I started as a property specialist in October 2026.
 
