@@ -7,7 +7,8 @@
 | Parklane_Renovate_53s_4x5.mp4 | ftmnt11_4 (53 s) | 1080×1350 (Facebook/IG feed) |
 | Parklane_Renovate_70s_9x16.mp4 | ftmnt11_3 (70 s, Taglish) | 1080×1920 |
 | Parklane_Renovate_70s_4x5.mp4 | ftmnt11_3 (70 s, Taglish) | 1080×1350 |
-| Parklane_Renovate_Thumbnail_9x16.jpg / _4x5.jpg | | Separate thumbnails, also embedded as each video's cover |
+| Parklane_Renovate_53s_Thumbnail_9x16.jpg / _4x5.jpg | 53 s | "STOP renovating the same house." (embedded as cover) |
+| Parklane_Renovate_70s_Thumbnail_9x16.jpg / _4x5.jpg | 70 s Taglish | "Ilang beses mo bang IRE-RENOVATE ang bahay mo?" + BAHAY vs LOT (embedded as cover) |
 
 ## Approach
 - **Story built on your voiceover.** Every graphic and cut is timed to your word timings: "RENOVATE" pops on the word, the red X marks hit on "small / short / garage", checklist ticks land as you list items, and blueprint rooms appear as you say "bedrooms / kitchen / garage".
