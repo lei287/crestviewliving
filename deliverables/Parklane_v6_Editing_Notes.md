@@ -5,8 +5,8 @@
 |---|---|---|
 | Parklane_Renovate_53s_9x16.mp4 | ftmnt11_4 (53 s) | 1080×1920 (Reels, TikTok, Shorts) |
 | Parklane_Renovate_53s_4x5.mp4 | ftmnt11_4 (53 s) | 1080×1350 (Facebook/IG feed) |
-| Parklane_Renovate_70s_9x16.mp4 | ftmnt11_3 (70 s) | 1080×1920 |
-| Parklane_Renovate_70s_4x5.mp4 | ftmnt11_3 (70 s) | 1080×1350 |
+| Parklane_Renovate_70s_9x16.mp4 | ftmnt11_3 (70 s, Taglish) | 1080×1920 |
+| Parklane_Renovate_70s_4x5.mp4 | ftmnt11_3 (70 s, Taglish) | 1080×1350 |
 | Parklane_Renovate_Thumbnail_9x16.jpg / _4x5.jpg | | Separate thumbnails, also embedded as each video's cover |
 
 ## Approach
@@ -22,6 +22,6 @@
 1. **Music is synthesized**, not a licensed track: there were no music credits available. For TikTok/IG you can add a trending sound in-app at low volume, or use the version as is.
 2. **No real interior or home-building footage:** the kitchen, bedroom and garage moments are motion graphics by design, as you chose.
 3. **Tripping-guide aerials** started as low-resolution video (880×496). They are AI-upscaled and look clean on a phone, but are softer than your phone clips.
-4. **70 s voiceover:** at about 0:14 the line sounds like "Maybe residential is the best for you" (the word "lot" is soft or missing). Subtitles show "Maybe a residential lot is the best for you" so the meaning is clear. Re-record that line if you want the audio to match exactly.
+4. **70 s Taglish voiceover:** subtitles are in Taglish, word for word as spoken. At about 0:14 the line "Baka residential **lot** muna…" sounds like "residential at muna". The subtitle shows "lot". At about 1:01 the spoken "ano yung ang unang bagay…" is subtitled "ano yung unang bagay…" (stumble removed). In this version the 0:31–0:37 drive clip was replaced at your request with a Vermosa lifestyle shot and the homes behind the wall.
 5. **53 s voiceover:** at about 0:29 you say "how **the big** kitchen is". I left your audio unchanged but the subtitle reads "how big the kitchen is".
 6. The 4:5 versions are reframed from the same edit; the graphics and end card are laid out separately for 4:5.
