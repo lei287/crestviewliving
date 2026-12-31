@@ -2,9 +2,9 @@
 
 I studied human behavior. Now I help people find their home.
 
-This year, I graduated with a BS in Psychology from Batangas State University and went straight into real estate, inspired by my sister, a senior property specialist, and her husband, our manager. They showed me that this work is about relationships: clients who go from strangers to family.
+Last year, I graduated with a BS in Psychology from Batangas State University and went straight into real estate, inspired by my sister, a senior property specialist, and her husband, our manager. They showed me that this work is about relationships: clients who go from strangers to family.
 
-With no sales experience, I joined ACE Batch 22, the Avida and Ayala Land training program, in October. On November 24, I closed my icebreaker sale.
+With no sales experience, I joined ACE Batch 22, the Avida and Ayala Land training program, in October 2026, and on November 24, I closed my icebreaker sale.
 
 Psychology taught me to understand people. Real estate is teaching me to understand their needs. Active listening and empathy guide every conversation I have with buyers.
 
