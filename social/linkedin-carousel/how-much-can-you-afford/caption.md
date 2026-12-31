@@ -5,7 +5,7 @@ The right budget isn't the biggest loan you can get approved for. It's a monthly
 Here's a simple way to check:
 
 1. Know your steady income
-Use regular income you can count on, not bonuses. Combine incomes only if both of you will pay long term.
+Base your budget on regular income you can count on, and treat bonuses as extra. Combine incomes only if both of you will pay long term.
 
 2. Keep the payment comfortable
 Lenders often check whether the monthly payment fits within about 30–35% of your gross monthly income. Lower is more comfortable, especially if you have other debts. Each lender has its own rules, so ask for their criteria.
