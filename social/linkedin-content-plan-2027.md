@@ -18,8 +18,20 @@ Everyday Life · 5 Questions Before a House · Reservation Fee · RFO · Down Pa
 | Tue Feb 23 | Carousel | Real Estate Terms Every Buyer Should Know |
 | Thu Feb 25 | Carousel | How Much Home Can You Afford? |
 
-## March to December (topics, to be fact-checked when written)
-- **March · Women and tax season:** Women and homeownership · Preparing your ITR and income documents · Self-employed and freelancer buyers · Building a down payment plan
+## March (scheduled)
+| Date | Type | Topic |
+|---|---|---|
+| Tue Mar 2 | Carousel | A Home Guide for Women Buyers (Women's Month) |
+| Thu Mar 4 | Carousel | Proof of Income: What Lenders Usually Ask For |
+| Tue Mar 9 | Text | National Women's Day reflection |
+| Thu Mar 11 | Carousel | Fire Safety Starts When You Choose a Home (Fire Prevention Month) |
+| Tue Mar 16 | Carousel | Self-Employed or Freelancer? You Can Still Buy a Home |
+| Thu Mar 18 | Carousel | Building Your Down Payment Plan |
+| Tue Mar 23 | Carousel | 4 Ways to Strengthen Your Home Loan Application |
+| Thu Mar 25 | Text | Holy Week reflection (Maundy Thursday) |
+| Tue Mar 30 | Carousel | Tax Season and Your Home Plans |
+
+## April to December (topics, to be fact-checked when written)
 - **April · Investing basics:** Buying to live vs. buying to rent out · What makes a location grow · Rental income: the real numbers · Summer site-visit checklist
 - **May · First-time buyers:** Step-by-step buying timeline · Common first-time buyer mistakes · Pre-selling: pros and cons · Questions to ask the developer
 - **June · Rainy season:** Checking flood risk and drainage · What to inspect at turnover (punch list) · Home insurance basics · Fresh graduates and first jobs
